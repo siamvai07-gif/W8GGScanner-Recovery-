@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">W8GGScanner</string>
+    <string name="screen_title">W8GGScanner Lab</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_workspace">Workspace</string>
+    <string name="nav_ai">AI</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Overlay Notification -->
+    <string name="overlay_channel_name">Quick-Return Launcher</string>
+    <string name="overlay_channel_desc">Shown while the optional draggable quick-return button is active.</string>
+    <string name="overlay_notif_title">Analysis quick-return active</string>
+    <string name="overlay_notif_text">Tap to return to W8GGScanner or stop the floating button.</string>
+    <string name="overlay_action_stop">Stop</string>
+    <string name="overlay_bubble_cd">Return to W8GGScanner analysis session</string>
+
+    <!-- General / Accessibility -->
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_close">Close</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_export_json">Export JSON</string>
+    <string name="action_export_text">Export Report</string>
+    <string name="action_import_apk">Import APK (SAF)</string>
+    <string name="action_compare_apk">Compare APK</string>
+    <string name="action_clear">Clear</string>
+    <string name="hero_banner_desc">Abstract scanning grid and recovery pulse illustration</string>
+</resources>

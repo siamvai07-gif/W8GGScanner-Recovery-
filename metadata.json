@@ -1,0 +1,8 @@
+{
+  "name": "W8GGScanner",
+  "description": "Android project shell for the imported siamvai07-gif/W8GGScanner-Recovery- repository, awaiting full source code or feature specifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
